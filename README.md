@@ -44,9 +44,9 @@ I learn by building — breaking things, troubleshooting them, and documenting w
 
 ---
 
-# 🚀 Featured Project
+# 🚀 Featured Projects
 
-## 🔄 End-to-End CI/CD Pipeline
+## 🔄 1. End-to-End CI/CD Pipeline
 
 **Status: ✅ Completed**
 
@@ -88,25 +88,53 @@ Jenkins
 
 ### What I implemented
 
-* Created a Flask web application with `/` and `/health` endpoints
-* Created a Dockerfile and containerized the application
-* Built and tested the application locally
-* Configured Jenkins for CI/CD automation
-* Connected GitHub to Jenkins using a webhook
-* Built Docker images through Jenkins
-* Pushed Docker images to Docker Hub
-* Deployed the containerized application to AWS EC2
-* Used SSH-based deployment
-* Troubleshot Docker authentication, ports, deployment configuration and webhook connectivity
+- Created a Flask web application with `/` and `/health` endpoints.
+- Created a Dockerfile and containerized the application.
+- Built and tested the application locally.
+- Configured Jenkins for CI/CD automation.
+- Connected GitHub to Jenkins using a webhook.
+- Built Docker images through Jenkins.
+- Pushed Docker images to Docker Hub.
+- Deployed the containerized application to AWS EC2.
+- Used SSH-based deployment.
+- Troubleshot Docker authentication, ports, deployment configuration and webhook connectivity.
 
 ### Repository
 
-🔗 **[View CI/CD Project](https://github.com/akhilapm55/devops-cicd-pipeline)**
+🔗 [View CI/CD Project](https://github.com/akhilapm55/devops-cicd-pipeline)
 
-### Key lesson
+### Key Lesson
 
 > A CI/CD pipeline isn't just about connecting tools. The real work is understanding what happens when one connection, credential, port, service, or deployment step fails.
 
+---
+
+## 🏗️ 2. Terraform Docker – Infrastructure as Code
+
+**Status: Hands-on Project**
+
+A practical project exploring Infrastructure as Code using Terraform and Docker.
+
+### What I worked on
+
+- Terraform configuration and initialization.
+- Infrastructure provisioning using Terraform.
+- Docker resource management through Terraform.
+- Understanding Terraform providers and resources.
+- Managing infrastructure through configuration files.
+- Learning the Terraform plan and apply workflow.
+
+### Technologies
+
+`Terraform` · `Docker` · `Infrastructure as Code`
+
+### Repository
+
+🔗 [View Terraform Docker IaC Project](https://github.com/akhilapm55/terraform-docker-iac)
+
+### Key Lesson
+
+> Terraform helps manage infrastructure through declarative configuration, making infrastructure provisioning more consistent and repeatable.  
 ---
 ### 🌐 AWS VPC & Networking
 
