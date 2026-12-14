@@ -108,245 +108,165 @@ Jenkins
 > A CI/CD pipeline isn't just about connecting tools. The real work is understanding what happens when one connection, credential, port, service, or deployment step fails.
 
 ---
-
-# ☁️ AWS Projects & Coursework
-
-The following projects are part of my hands-on **Cloud & DevOps coursework and AWS practice**.
-
-I distinguish completed coursework from projects that are still being developed so that this profile reflects my actual experience.
-
----
-
-## ✅ Completed AWS Work
-
 ### 🌐 AWS VPC & Networking
 
-**Status: Completed**
+**Status: Completed – Hands-on AWS Coursework**
 
-Hands-on implementation of AWS networking concepts including:
+Implemented AWS networking configurations using the AWS Management Console as part of Cloud & DevOps training.
 
-* VPC design
-* Public and private subnets
-* Internet Gateway
-* NAT Gateway
-* Route tables
-* Security Groups
-* Network ACLs
-* VPC peering
-* Multi-subnet architecture
-* Connectivity testing
+**Topics covered:**
+- VPC creation and CIDR configuration
+- Public and private subnet configuration
+- Internet Gateway (IGW)
+- NAT Gateway
+- Route tables and route associations
+- Security Groups
+- Network ACLs (NACLs)
+- VPC peering
+- Multi-subnet network architecture
+- Network connectivity and routing concepts
 
-🔗 **[Repository – Coming Soon](#)**
+**Implementation:** AWS Management Console
+
+**Note:** This was completed as hands-on AWS coursework. It was not an independently developed Terraform automation project.
+---
+
+# 🔨 Current Learning & Development
+
+## 🌱 Terraform – Infrastructure as Code
+
+**Status: Hands-on Experience | Improving**
+
+Worked with Terraform to provision AWS infrastructure and understand Infrastructure as Code.
+
+**Hands-on experience:**
+
+- Terraform configuration and providers
+- AWS VPC creation
+- Subnet configuration
+- Internet Gateway
+- Route tables and associations
+- Security Groups
+- EC2 provisioning
+- Terraform initialization, planning and applying configurations
+
+**Currently focusing on:**
+
+- Reusable Terraform configurations
+- Variables and outputs
+- Terraform state management
+- Infrastructure automation
+- Building more complete AWS infrastructure
+
+🔗 [Terraform & DevOps Projects](https://github.com/akhilapm55/terraform-docker-iac)
 
 ---
 
-### 🗄️ Amazon RDS / MariaDB
+## ☸️ Kubernetes – Container Orchestration
 
-**Status: Completed**
+**Status: Basic Hands-on Coursework | Learning**
 
-Worked with Amazon RDS and MariaDB including:
+Learning Kubernetes fundamentals and understanding how containerized applications are deployed and managed.
 
-* RDS database creation
-* Connectivity from AWS EC2
-* MySQL Workbench connection
-* MySQL Shell
-* SSL/TLS database connections
-* Secure transport configuration
-* Database testing and cleanup
+**Topics covered:**
 
-🔗 **[Repository – Coming Soon](#)**
+- Pods
+- Deployments
+- Replica management
+- Services (ClusterIP, NodePort, LoadBalancer)
+- Basic Kubernetes networking
+- Application deployment
+- Ingress fundamentals
+- Scaling and self-healing concepts
 
----
+**Currently focusing on:**
 
-### ⚡ Amazon DynamoDB
-
-**Status: Completed**
-
-Hands-on work with:
-
-* DynamoDB table creation
-* Partition keys
-* Item creation
-* On-demand capacity
-* Encryption
-* Point-in-time / backup concepts
-* Table deletion and backup behaviour
-
-🔗 **[Repository – Coming Soon](#)**
-
----
-
-### 📊 Amazon Redshift Serverless
-
-**Status: Completed**
-
-Worked with:
-
-* Redshift Serverless
-* Namespace and workgroup configuration
-* Base capacity configuration
-* Query Editor v2
-* SQL table creation
-* Query execution
-
-🔗 **[Repository – Coming Soon](#)**
-
----
-
-### 🏗️ AWS CloudFormation
-
-**Status: Completed / Coursework**
-
-Hands-on CloudFormation exercises involving:
-
-* S3 bucket creation
-* S3 versioning
-* CloudFormation stacks
-* VPC creation
-* Public subnet
-* EC2 instance provisioning
-* SNS notifications
-
-🔗 **[Repository – Coming Soon](#)**
-
----
-
-### 📈 AWS Monitoring & Notifications
-
-**Status: Completed / Coursework**
-
-Hands-on work with:
-
-* CloudWatch
-* EC2 monitoring
-* CPU alarms
-* SNS notifications
-* Billing monitoring concepts
-
-🔗 **[Repository – Coming Soon](#)**
-
----
-
-# 🔨 In Progress
-
-## 🌱 Terraform Infrastructure as Code
-
-**Status: 🚧 In Progress**
-
-Currently learning Terraform and working toward managing AWS infrastructure through Infrastructure as Code.
-
-Planned implementation:
-
-```text
-Terraform
-    │
-    ├── VPC
-    ├── Subnets
-    ├── Route Tables
-    ├── Security Groups
-    └── EC2
-```
-
-🔗 **[Terraform Projects – Coming Soon](#)**
-
----
-
-## ☸️ Kubernetes
-
-**Status: 🚧 In Progress**
-
-Currently learning Kubernetes fundamentals and container orchestration.
-
-Planned areas:
-
-* Pods
-* Deployments
-* Services
-* ConfigMaps
-* Secrets
-* Namespaces
-* Health checks
-* Kubernetes networking
-* Application deployment
-
-🔗 **[Kubernetes Projects – Coming Soon](#)**
+- ConfigMaps and Secrets
+- Namespaces
+- Health checks and probes
+- Kubernetes networking
+- Practical application deployment
 
 ---
 
 # 🗺️ Learning Roadmap
 
-My current learning path is focused on moving from application development toward practical Cloud & DevOps engineering.
+My learning path focuses on building practical Cloud & DevOps skills by combining my previous web development experience with cloud infrastructure, automation and deployment practices.
 
 ```text
-Web Development
-      │
-      ▼
+Web Development Experience
+          │
+          ▼
 Linux & Networking
-      │
-      ▼
-AWS Fundamentals
-      │
-      ▼
-Docker
-      │
-      ▼
+          │
+          ▼
+AWS Cloud Fundamentals
+          │
+          ▼
+Docker & Containerization
+          │
+          ▼
 CI/CD & Jenkins
-      │
-      ▼
-Terraform
-      │
-      ▼
-Kubernetes
-      │
-      ▼
-Advanced AWS
-      │
-      ▼
-DevOps / Cloud Engineer
+          │
+          ▼
+Terraform & Infrastructure as Code
+          │
+          ▼
+Kubernetes & Orchestration
+          │
+          ▼
+Advanced Cloud & DevOps Practices
 ```
 
-### ✅ Completed
+### ✅ Completed / Hands-on Experience
 
-* Web development fundamentals
-* PHP / CodeIgniter
-* React.js
-* JavaScript
-* MySQL
-* Git & GitHub
-* Linux fundamentals
-* AWS fundamentals
-* EC2
-* IAM
-* S3
-* Security Groups
-* Docker fundamentals
-* Jenkins fundamentals
-* CI/CD concepts
-* End-to-end CI/CD portfolio project
-* AWS hands-on coursework
+- 3+ years of Web Development
+- PHP / CodeIgniter
+- React.js
+- JavaScript
+- MySQL
+- Git & GitHub
+- Linux fundamentals
+- AWS fundamentals
+- EC2, IAM and S3
+- AWS networking coursework
+- Amazon RDS / MariaDB
+- DynamoDB
+- Redshift Serverless
+- CloudFormation
+- CloudWatch and SNS
+- Docker and Docker Compose
+- Jenkins fundamentals
+- CI/CD pipeline implementation
+- GitHub webhook integration
+- Docker Hub image publishing
+- Application deployment to AWS EC2
+- Basic Kubernetes coursework
+- Terraform-based AWS infrastructure provisioning
 
-### 🚧 In Progress
+### 🚧 Currently Improving
 
-* Terraform
-* Kubernetes
-* Advanced AWS architecture
-* Infrastructure as Code
-* Container orchestration
+- Advanced Terraform and Infrastructure as Code
+- Kubernetes and container orchestration
+- Advanced AWS architecture
+- Linux administration and troubleshooting
+- Python and Bash scripting
+- Monitoring and automation
 
-### 🎯 Next
+### 🎯 Next Learning Goals
 
-* Build reusable Terraform infrastructure
-* Deploy applications to Kubernetes
-* Improve CI/CD automation
-* Combine Terraform + Docker + Jenkins + AWS
-* Build a complete production-style cloud deployment
-* Strengthen DevOps interview preparation
+- Build reusable Terraform infrastructure
+- Improve Kubernetes deployment and management skills
+- Strengthen CI/CD automation
+- Combine Terraform, Docker, Jenkins and cloud infrastructure
+- Implement monitoring and logging solutions
+- Build and document complete cloud deployment workflows
 
 ---
 
 # 💻 Previous Web Development Experience
 
-Before moving toward Cloud & DevOps, I worked primarily as a web developer.
+Before focusing on Cloud & DevOps, I worked as a Web Developer with over 3 years of experience building and maintaining websites and web applications.
 
 ### Technologies
 
@@ -354,113 +274,105 @@ Before moving toward Cloud & DevOps, I worked primarily as a web developer.
 
 ### Experience
 
-* Developed business websites and web applications
-* Worked with PHP and CodeIgniter
-* Built interfaces using React.js and JavaScript
-* Worked with MySQL databases
-* Managed Git/GitHub workflows
-* Deployed applications to servers
-* Configured Cloudflare CDN and edge settings
-* Worked with clients on real-world web projects
+- Developed business websites and web applications.
+- Built frontend interfaces using React.js and JavaScript.
+- Worked with PHP and CodeIgniter.
+- Managed MySQL databases.
+- Used Git and GitHub for version control.
+- Deployed applications to server environments.
+- Configured SSL certificates and Cloudflare CDN.
+- Performed website troubleshooting and maintenance.
+- Worked with real-world application deployment and server configurations.
 
-This experience is now helping me understand DevOps from both sides: **how applications are built and how they are deployed and operated.**
+This experience provides a foundation for understanding both sides of software delivery: **building applications and deploying, managing and maintaining them.**
 
 ---
 
-# 🧪 How I Learn
+# 🧪 My Hands-on Learning Approach
 
-I prefer hands-on learning over memorizing commands.
+I believe in understanding concepts through practical implementation rather than memorizing commands.
 
-My approach is:
+My learning approach:
 
 ```text
-Learn the concept
-      ↓
-Build something
-      ↓
-Break it
-      ↓
-Troubleshoot
-      ↓
-Understand the root cause
-      ↓
-Document it
-      ↓
-Build it again
+Understand the Concept
+         ↓
+Implement It
+         ↓
+Test the Configuration
+         ↓
+Troubleshoot Issues
+         ↓
+Understand the Root Cause
+         ↓
+Document the Learning
+         ↓
+Improve the Implementation
 ```
 
-My repositories are intended to show the actual learning process — including architecture, configuration, troubleshooting, and lessons learned.
+My repositories reflect my practical learning, including configurations, deployment workflows, troubleshooting experiences and project documentation.
 
 ---
 
-# 📂 Portfolio
+# 📂 Portfolio Projects
 
-### Cloud & DevOps
+### ☁️ Cloud & DevOps
 
-* 🔄 [End-to-End CI/CD Pipeline](https://github.com/akhilapm55/devops-cicd-pipeline) — **Completed**
-* 🌱 [Terraform AWS Infrastructure](#) — **In Progress**
-* ☸️ [Kubernetes Deployment](#) — **In Progress**
-* ☁️ [AWS Cloud Projects](#) — **Coursework / Documentation**
+- 🔄 [DevOps CI/CD Pipeline](https://github.com/akhilapm55/devops-cicd-pipeline) — **Hands-on Portfolio Project**
+- 🏗️ [Terraform Docker IaC](https://github.com/akhilapm55/terraform-docker-iac) — **Infrastructure as Code**
+- ☁️ AWS Cloud Projects — **Completed Coursework** 
 
-### Web Development
+### 🌐 Web Development
 
-* 💍 [Asha & Romeo Wedding Website](https://github.com/akhilapm55/asha-romeo-wedding)
-* 🥬 [FreshlyDrop](https://github.com/akhilapm55/freshly_drop)
-* 🌐 [More Web Projects](https://github.com/akhilapm55?tab=repositories)
+- 💍 [Asha & Romeo Wedding Website](https://github.com/akhilapm55/asha-romeo-wedding)
+- 🥬 [FreshlyDrop](https://github.com/akhilapm55/freshly_drop)
+- 🌐 [More Web Development Projects](https://github.com/akhilapm55?tab=repositories)
 
 ---
 
 # 🛠️ Tools & Technologies
 
-| Category        | Technologies                           |
-| --------------- | -------------------------------------- |
-| Cloud           | AWS                                    |
-| Infrastructure  | Terraform *(learning)*                 |
-| Containers      | Docker, Docker Compose                 |
-| Orchestration   | Kubernetes *(learning)*                |
-| CI/CD           | Jenkins                                |
-| Version Control | Git, GitHub                            |
-| OS              | Linux                                  |
-| Web Servers     | Nginx                                  |
-| Development     | PHP, CodeIgniter, JavaScript, React.js |
-| Databases       | MySQL, MariaDB, DynamoDB               |
-| Monitoring      | CloudWatch                             |
-| Messaging       | SNS                                    |
-| CDN / Edge      | Cloudflare                             |
+| Category               | Technologies                           |
+| ---------------------- | -------------------------------------- |
+| Cloud                  | AWS, Azure                             |
+| Infrastructure as Code | Terraform                              |
+| Containers             | Docker, Docker Compose                 |
+| Orchestration          | Kubernetes                             |
+| CI/CD                  | Jenkins, GitHub Actions                |
+| Version Control        | Git, GitHub                            |
+| Operating Systems      | Linux                                  |
+| Web Servers            | Nginx                                  |
+| Scripting              | Python (Basics), Bash                  |
+| Development            | PHP, CodeIgniter, JavaScript, React.js |
+| Databases              | MySQL, MariaDB, DynamoDB               |
+| Monitoring             | AWS CloudWatch                         |
+| Notifications          | AWS SNS                                |
+| CDN / Edge             | Cloudflare                             |
 
 ---
 
 # 📌 Portfolio Principles
 
-I am building this portfolio around a few principles:
-
-* **Build before claiming**
-* **Document before moving on**
-* **Understand the architecture, not just the commands**
-* **Troubleshoot instead of hiding failures**
-* **Prefer reproducible infrastructure**
-* **Keep improving existing projects rather than collecting unfinished repositories**
+- **Build before claiming:** Focus on actual implementation.
+- **Understand the architecture:** Know why each component is used.
+- **Troubleshoot and learn:** Understand failures instead of just following instructions.
+- **Document practical work:** Keep projects understandable and reproducible.
+- **Keep improving:** Build on existing projects rather than collecting unfinished repositories.
 
 ---
 
 # 📫 Connect With Me
 
-<p align="left">
-
-<a href="https://github.com/akhilapm55">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-</p>
+\<p align="left"> \<a href="[https://github.com/akhilapm55](https://github.com/akhilapm55)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \<a href="[https://www.linkedin.com/in/akhila-pm-73a65b211/](https://www.linkedin.com/in/akhila-pm-73a65b211/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \</p>
 
 ---
 
-### 🚀 Currently building toward a Cloud & DevOps career
+### 🚀 Cloud & DevOps Engineering
 
-**Web Developer → Cloud & DevOps Engineer**
+**Web Development Experience | Cloud & DevOps Engineering**
 
-⭐ Feel free to explore my repositories and follow the journey.
+Building on my 3+ years of web development experience, I'm expanding my practical skills in cloud infrastructure, containerization, CI/CD automation and Infrastructure as Code.
+
+Currently focusing on becoming a well-rounded Cloud & DevOps Engineer through hands-on projects and continuous learning.
+
+⭐ Explore my repositories to follow my projects and practical learning journey.
